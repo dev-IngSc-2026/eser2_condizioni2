@@ -1,0 +1,18 @@
+{
+    "workbench.colorCustomizations": {
+        "titleBar.activeBackground": "#d1aded",
+        "titleBar.activeForeground": "#000000",
+        "titleBar.inactiveBackground": "#d1aded",
+        "titleBar.inactiveForeground": "#000000",
+        "titleBar.border": "#d1aded",
+        "activityBar.background": "#d1aded",
+        "activityBar.foreground": "#000000",
+        "statusBar.background": "#d1aded",
+        "statusBar.foreground": "#000000",
+        "statusBar.debuggingBackground": "#d1aded",
+        "statusBar.debuggingForeground": "#000000",
+        "tab.activeBorder": "#d1aded",
+        "iLoveWorkSpaceColors": true,
+        "iLoveWorkSpaceRandom": false
+    }
+}
